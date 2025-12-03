@@ -1,0 +1,14 @@
+# OpenCV Cartoonify and Sketch
+
+This repository contains two Python scripts that use OpenCV to apply real-time webcam effects:
+
+- **cartoonify.py** → Cartoon effect
+- **sketch.py** → Pencil sketch effect
+
+## Requirements
+- Python 3.x
+- OpenCV (`cv2`)
+
+Install dependencies:
+```bash
+pip install -r requirements.txt
