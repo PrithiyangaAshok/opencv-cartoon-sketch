@@ -1,4 +1,4 @@
-# OpenCV Cartoonify and Sketch
+# OpenCV Comicstream and Sketch
 
 This repository contains two Python scripts that use OpenCV to apply real-time webcam effects:
 
@@ -11,4 +11,5 @@ This repository contains two Python scripts that use OpenCV to apply real-time w
 
 Install dependencies:
 ```bash
+
 pip install -r requirements.txt
